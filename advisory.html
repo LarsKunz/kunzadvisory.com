@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunz Advisory – økonomi og rådgivning</title>
+<meta name="description" content="Kunz Advisory – regnskab, projektøkonomi og rådgivning til NGO'er, foreninger og velgørende formål samt selskaber og holdingselskaber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.seg{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.seg a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--line);background:var(--bg)}
+.seg a i{width:16px;height:16px;border-radius:50%;border:5px solid var(--green)}
+.seg a.co i{border-color:var(--amber)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.why p{margin:0 0 16px;max-width:36em}
+@media(max-width:820px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>Kunz Advisory</a>
+    <nav class="nav" aria-label="Menu">
+      <a href="cfo.html">CFO</a>
+      <a href="advisory.html" aria-current="page">Advisory</a>
+      <a class="opt" href="#kontakt"><span data-da>Kontakt</span><span data-en>Contact</span></a>
+      <div class="lang" role="group" aria-label="Sprog / Language">
+        <button type="button" id="b-da" aria-pressed="true">DA</button>
+        <button type="button" id="b-en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker" style="color:var(--green)">Kunz Advisory</p>
+      <h1><span data-da>CFO-erfaring til organisationer og selskaber, der ikke har brug for en fuldtids-CFO</span><span data-en>CFO experience for organisations and companies that don't need a full-time CFO</span></h1>
+      <p class="lead">
+        <span data-da>Regnskab, økonomistyring og rådgivning med baggrund i revision og 17 år i økonomiledelse – så I får styr på tallene og et sikkert grundlag for jeres beslutninger.</span>
+        <span data-en>Accounting, financial management and advice built on a background in audit and 17 years in finance leadership – so you get the numbers in order and a sound basis for your decisions.</span>
+      </p>
+      <div class="seg">
+        <a href="#ngo"><i></i><span data-da>NGO'er og foreninger</span><span data-en>NGOs and associations</span></a>
+        <a class="co" href="#selskaber"><i></i><span data-da>Selskaber</span><span data-en>Companies</span></a>
+      </div>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <path d="M20 470 L140 470 L190 420 L190 330" fill="none" stroke="var(--green)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M330 190 L330 110 L380 60 L490 60" fill="none" stroke="var(--amber)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <g stroke="var(--ink)" stroke-width="5" fill="var(--bg)">
+          <circle cx="40" cy="470" r="13"/><circle cx="480" cy="60" r="13"/>
+        </g>
+        <text class="st" x="26" y="447"><tspan data-da>NGO'er og foreninger</tspan><tspan data-en>NGOs and associations</tspan></text>
+        <text class="st" x="500" y="36" text-anchor="end"><tspan data-da>Selskaber</tspan><tspan data-en>Companies</tspan></text>
+      </svg>
+      <div class="portrait" style="box-shadow:0 0 0 6px var(--green),0 24px 48px rgba(10,30,70,.18)"><img src="lars-kunz.jpg" alt="Lars Kunz" width="400" height="400"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="ngo">
+  <div class="wrap">
+    <div class="sec-h"><span class="dot" style="border-color:var(--green)"></span><h2><span data-da>NGO'er, foreninger og velgørende formål</span><span data-en>NGOs, associations and charities</span></h2></div>
+    <p class="intro"><span data-da>Jeg kender både bevillingsgivernes krav og hverdagen i organisationer, hvor økonomien ofte hviler på få skuldre – og har været projektleder på mere end 30 offentlige og private projekter.</span><span data-en>I know both donors' requirements and everyday life in organisations where finance often rests on a few shoulders – and I have managed more than 30 public and private projects.</span></p>
+    <div class="grid">
+      <article class="card"><span class="ln" style="background:var(--green)"></span>
+        <h3><span data-da>Projektøkonomi</span><span data-en>Project finance</span></h3>
+        <ul>
+          <li><span data-da>Budgetter og projektregnskaber</span><span data-en>Budgets and project accounts</span></li>
+          <li><span data-da>Afrapportering til CISU, fonde og andre bevillingsgivere</span><span data-en>Reporting to CISU, foundations and other donors</span></li>
+          <li><span data-da>Partnerafregning og dokumentation til revision</span><span data-en>Partner settlements and audit documentation</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--blue)"></span>
+        <h3><span data-da>Løbende økonomi</span><span data-en>Day-to-day finance</span></h3>
+        <ul>
+          <li><span data-da>Bogføring og afstemning</span><span data-en>Bookkeeping and reconciliation</span></li>
+          <li><span data-da>Løn og administration</span><span data-en>Payroll and administration</span></li>
+          <li><span data-da>Årsregnskab til generalforsamlingen</span><span data-en>Annual accounts for the general meeting</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--amber)"></span>
+        <h3><span data-da>Indberetninger</span><span data-en>Statutory filings</span></h3>
+        <ul>
+          <li><span data-da>Gaveindberetning og § 8 A</span><span data-en>Donation reporting and § 8 A</span></li>
+          <li><span data-da>Medlems- og egenfinansieringsopgørelser</span><span data-en>Membership and self-financing statements</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--red)"></span>
+        <h3><span data-da>Bestyrelsen</span><span data-en>The board</span></h3>
+        <ul>
+          <li><span data-da>Økonomirapportering og budgetopfølgning</span><span data-en>Financial reporting and budget follow-up</span></li>
+          <li><span data-da>Sparring om økonomi og risici</span><span data-en>Sparring on finances and risks</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="selskaber">
+  <div class="wrap">
+    <div class="sec-h"><span class="dot" style="border-color:var(--amber)"></span><h2><span data-da>Selskaber og holdingselskaber</span><span data-en>Companies and holding companies</span></h2></div>
+    <p class="intro"><span data-da>For ejere af ApS'er, holdingselskaber og mindre virksomheder, der vil have regnskab og skat gjort ordentligt – og en at spørge, når der skal træffes beslutninger.</span><span data-en>For owners of private limited companies, holding companies and small businesses who want accounts and tax done properly – and someone to ask when decisions need to be made.</span></p>
+    <div class="grid">
+      <article class="card"><span class="ln" style="background:var(--amber)"></span>
+        <h3><span data-da>Årsrapport og skat</span><span data-en>Annual report and tax</span></h3>
+        <ul>
+          <li><span data-da>Årsrapport til Erhvervsstyrelsen</span><span data-en>Annual report to the Danish Business Authority</span></li>
+          <li><span data-da>Selskabsselvangivelse</span><span data-en>Corporate tax return</span></li>
+          <li><span data-da>Sambeskatning</span><span data-en>Joint taxation</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--blue)"></span>
+        <h3><span data-da>Holding og udbytte</span><span data-en>Holding and dividends</span></h3>
+        <ul>
+          <li><span data-da>Udbytteplanlægning</span><span data-en>Dividend planning</span></li>
+          <li><span data-da>Investeringer i selskabet</span><span data-en>Investments held in the company</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--green)"></span>
+        <h3><span data-da>Løbende bogføring</span><span data-en>Ongoing bookkeeping</span></h3>
+        <ul>
+          <li><span data-da>Bogføring og afstemning</span><span data-en>Bookkeeping and reconciliation</span></li>
+          <li><span data-da>Moms og indberetninger</span><span data-en>VAT and filings</span></li>
+        </ul>
+      </article>
+      <article class="card"><span class="ln" style="background:var(--red)"></span>
+        <h3><span data-da>Rådgivning</span><span data-en>Advisory</span></h3>
+        <ul>
+          <li><span data-da>Selskabsstruktur og skat</span><span data-en>Company structure and tax</span></li>
+          <li><span data-da>Virksomhedsskatteordningen for selvstændige</span><span data-en>The Danish business tax scheme for the self-employed</span></li>
+          <li><span data-da>Ledelsesrapportering og KPI'er</span><span data-en>Management reporting and KPIs</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="wrap why">
+    <div>
+      <div class="sec-h"><span class="dot"></span><h2><span data-da>AI i økonomifunktionen</span><span data-en>AI in the finance function</span></h2></div>
+      <p><span data-da>Jeg bruger AI i praksis – fra at samle data fra flere systemer ét sted til AI-økonomiassistenter, der svarer på spørgsmål om tallene i almindeligt sprog og forbereder afstemninger og rapporter.</span><span data-en>I use AI in practice – from bringing data from several systems together in one place to AI finance assistants that answer questions about the numbers in plain language and prepare reconciliations and reports.</span></p>
+    </div>
+    <div>
+      <p><span data-da>Det kommer jeres økonomi til gode, uanset størrelse og økonomisystem – og jeg kan hjælpe jer med at komme i gang selv.</span><span data-en>That benefits your finances whatever your size and finance system – and I can help you get started yourselves.</span></p>
+      <a class="btn" href="cfo.html"><span data-da>Se min baggrund</span><span data-en>See my background</span> →</a>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2><span data-da>Lad os tage en snak</span><span data-en>Let's talk</span></h2>
+      <p><span data-da>Fortæl kort, hvad I har brug for, så vender jeg tilbage – typisk inden for et døgn.</span><span data-en>Tell me briefly what you need and I will get back to you – usually within a day.</span></p>
+    </div>
+    <div class="clist">
+      <a class="citem" href="mailto:lars@kunzadvisory.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+        <span><small>E-mail</small><strong>lars@kunzadvisory.com</strong></span>
+      </a>
+      <a class="citem" href="https://www.linkedin.com/in/larskunz/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+        <span><small>LinkedIn</small><strong>linkedin.com/in/larskunz</strong></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap"><span>Kunz Advisory · CVR 38911902</span><span>lars@kunzadvisory.com</span></div>
+</footer>
+<script src="lang.js"></script>
+</body>
+</html>

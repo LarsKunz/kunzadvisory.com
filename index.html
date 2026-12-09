@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lars Kunz – Kunz Advisory</title>
+<meta name="claude:search" content="Personal website hub for a Danish finance professional, in Danish and English. A portrait on a route-map line introduces him, followed by two large entry points: a CFO profile and an advisory practice for organisations and companies. Similar to a personal business card site or a LinkedIn-style profile page.">
+<meta name="description" content="Lars Kunz – CFO og rådgiver. 17 års erfaring i økonomi og revision. Kunz Advisory hjælper NGO'er, foreninger og selskaber med økonomi, regnskab og rådgivning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.door{position:relative;display:flex;flex-direction:column;gap:14px;padding:34px 32px 30px;border-radius:24px;text-decoration:none;border:1px solid var(--line);background:var(--bg);transition:transform .2s,box-shadow .2s}
+.door:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(10,30,70,.12)}
+.door .tag{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--mute)}
+.door .tag i{width:26px;height:26px;border-radius:50%;border:7px solid var(--blue);flex:none}
+.door.adv .tag i{border-color:var(--green)}
+.door h3{font-size:clamp(26px,3vw,34px)}
+.door p{margin:0;color:var(--mute)}
+.door ul{margin:0;padding-left:18px}.door li{margin:3px 0}.door li::marker{color:var(--blue)}
+.door .go{margin-top:auto;padding-top:10px;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:8px}
+.door.adv .go{color:var(--green)}
+@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>Kunz Advisory</a>
+    <nav class="nav" aria-label="Menu">
+      <a href="cfo.html">CFO</a>
+      <a href="advisory.html">Advisory</a>
+      <a class="opt" href="#kontakt"><span data-da>Kontakt</span><span data-en>Contact</span></a>
+      <div class="lang" role="group" aria-label="Sprog / Language">
+        <button type="button" id="b-da" aria-pressed="true">DA</button>
+        <button type="button" id="b-en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">CFO · HD(R)</p>
+      <h1>Lars Kunz</h1>
+      <p class="lead">
+        <span data-da>Jeg har arbejdet med økonomi i 17 år – fra revision hos Dansk Revision og Beierholm til ansvaret for økonomifunktionen i danske og internationale virksomheder som Head of Finance, Group Finance Manager og CFO. Jeg brænder for overblik, data og at bruge AI i økonomifunktionen i praksis.</span>
+        <span data-en>I have worked in finance for 17 years – from audit at Dansk Revision and Beierholm to leading the finance function in Danish and international companies as Head of Finance, Group Finance Manager and CFO. I care about clarity, data and putting AI to practical use in the finance function.</span>
+      </p>
+      <div class="cta">
+        <a class="btn pri" href="https://www.linkedin.com/in/larskunz/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="#kontakt"><span data-da>Kontakt</span><span data-en>Contact</span></a>
+      </div>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <path d="M20 470 L140 470 L190 420 L190 330" fill="none" stroke="var(--blue)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M330 190 L330 110 L380 60 L490 60" fill="none" stroke="var(--blue)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M380 300 L440 360 L440 470" fill="none" stroke="var(--green)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <g stroke="var(--ink)" stroke-width="5" fill="var(--bg)">
+          <circle cx="40" cy="470" r="13"/><circle cx="480" cy="60" r="13"/><circle cx="440" cy="460" r="13"/>
+        </g>
+        <text class="st" x="26" y="447"><tspan data-da>Revision</tspan><tspan data-en>Audit</tspan></text>
+        <text class="st" x="500" y="36" text-anchor="end">CFO</text>
+        <text class="st" x="420" y="505" text-anchor="middle">Advisory</text>
+      </svg>
+      <div class="portrait"><img src="lars-kunz.jpg" alt="Lars Kunz" width="400" height="400"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="wrap">
+    <div class="doors">
+      <a class="door" href="cfo.html">
+        <span class="tag"><i></i><span data-da>Profil og erfaring</span><span data-en>Profile and experience</span></span>
+        <h3>Lars Kunz – CFO</h3>
+        <p><span data-da>Erfaring med at lede økonomifunktioner på tværs af lande, selskaber og systemer – tæt på direktion og bestyrelse.</span><span data-en>Experience leading finance functions across countries, entities and systems – close to executive management and boards.</span></p>
+        <ul>
+          <li><span data-da>Rapportering, konsolidering og KPI'er</span><span data-en>Reporting, consolidation and KPIs</span></li>
+          <li><span data-da>ERP-implementering og turnaround</span><span data-en>ERP implementation and turnaround</span></li>
+          <li><span data-da>Data og AI i økonomifunktionen</span><span data-en>Data and AI in the finance function</span></li>
+        </ul>
+        <span class="go"><span data-da>Se profil og CV</span><span data-en>View profile and CV</span> →</span>
+      </a>
+      <a class="door adv" href="advisory.html">
+        <span class="tag"><i></i><span data-da>Økonomi og rådgivning</span><span data-en>Finance and advisory</span></span>
+        <h3>Kunz Advisory</h3>
+        <p><span data-da>Regnskab, økonomistyring og rådgivning til organisationer og selskaber, der ikke har brug for en fuldtids-CFO.</span><span data-en>Accounting, financial management and advice for organisations and companies that don't need a full-time CFO.</span></p>
+        <ul>
+          <li><span data-da>NGO'er, foreninger og velgørende formål</span><span data-en>NGOs, associations and charities</span></li>
+          <li><span data-da>Selskaber og holdingselskaber</span><span data-en>Companies and holding companies</span></li>
+        </ul>
+        <span class="go"><span data-da>Se ydelser</span><span data-en>View services</span> →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b><span data-da>17 år</span><span data-en>17 years</span></b><span data-da>i økonomi og revision</span><span data-en>in finance and audit</span></div>
+      <div class="stat"><b>45+</b><span data-da>lokationer i én nordisk økonomifunktion</span><span data-en>locations in one Nordic finance function</span></div>
+      <div class="stat"><b>30+</b><span data-da>offentlige og private projekter ledet</span><span data-en>public and private projects managed</span></div>
+      <div class="stat"><b>AI</b><span data-da>økonomiassistenter i drift i praksis</span><span data-en>finance assistants running in practice</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2><span data-da>Kontakt</span><span data-en>Contact</span></h2>
+      <p><span data-da>Skriv til mig på mail eller LinkedIn. Jeg svarer typisk inden for et døgn.</span><span data-en>Write to me by email or on LinkedIn. I usually reply within a day.</span></p>
+    </div>
+    <div class="clist">
+      <a class="citem" href="mailto:lars@kunzadvisory.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+        <span><small>E-mail</small><strong>lars@kunzadvisory.com</strong></span>
+      </a>
+      <a class="citem" href="https://www.linkedin.com/in/larskunz/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+        <span><small>LinkedIn</small><strong>linkedin.com/in/larskunz</strong></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap"><span>Kunz Advisory · CVR 38911902</span><span>lars@kunzadvisory.com</span></div>
+</footer>
+<script src="lang.js"></script>
+</body>
+</html>
